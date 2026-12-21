@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         gisbi-kim conference-explorer 全文直链
 // @namespace    local.gisbi-kim-explorer-fulltext
-// @version      1.1.1
+// @version      1.1.2
 // @description  在论文详情弹窗注入 OpenReview PDF / arXiv / arXiv PDF / alphaXiv 直链；arXiv 按标题精确匹配，匹配不到时给搜索链接
 // @match        https://gisbi-kim.github.io/conference-explorers/*
 // @grant        GM_xmlhttpRequest
@@ -10,6 +10,7 @@
 // @homepageURL  https://github.com/yulong-ge/conference-explorer-fulltext
 // @updateURL    https://raw.githubusercontent.com/yulong-ge/conference-explorer-fulltext/main/userscript/conference-explorer-fulltext.user.js
 // @downloadURL  https://raw.githubusercontent.com/yulong-ge/conference-explorer-fulltext/main/userscript/conference-explorer-fulltext.user.js
+// @license      LicenseRef-MITNC-1.0
 // ==/UserScript==
 
 (function () {

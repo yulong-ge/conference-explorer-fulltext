@@ -1,5 +1,7 @@
 # conference-explorer-fulltext
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 [gisbi-kim conference-explorers](https://gisbi-kim.github.io/conference-explorers/neurips2026/)（neurips2026、icra2026 等）的浏览器用户脚本：在论文详情弹窗注入全文直链。
 
 ## 为什么需要
@@ -24,3 +26,7 @@ explorer 站点数据管线只收集两类链接：neurips.cc 官方海报页（
 ## 适用范围
 
 `https://gisbi-kim.github.io/conference-explorers/*` 全部会议页面通用（同构 DOM）。arXiv 预印本覆盖率取决于论文是否放出预印本；无预印本的论文只提供搜索兜底。
+
+## 许可
+
+[MITNC-1.0](LICENSE)（`LicenseRef-MITNC-1.0`，MIT + NO CLAUDE License）。
